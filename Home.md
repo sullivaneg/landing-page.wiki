@@ -93,8 +93,8 @@ Some more specific demonstrations of my technical skills. Each skill will have p
 * [Configuring DHCP Cisco Core Switch (Packet Tracer Lab)](https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-3.3%3A-DHCP-Server-in-Packet-Tracer)
 
 ### NAT
-* [Configuring Static NAT)[https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-6.1%3A-NAT-Configuration-%28Static-NAT%29]
-* [Configuring PAT)[https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-6.2%3A-NAT-Configuration-%28PAT%29]
+* [Configuring Static NAT](https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-6.1%3A-NAT-Configuration-%28Static-NAT%29)
+* [Configuring PAT](https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-6.2%3A-NAT-Configuration-%28PAT%29)
 * [Champlain Example Lab - Networking with Cisco 2811 Routers and Static NAT and PAT](https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-6.3%3A-NAT-LAB-3%3A-Champlain-Example-Lab)
 
 ## Network Monitoring
