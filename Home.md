@@ -36,7 +36,7 @@ A menu of my tech journals for all my classes sorted by subject matter.
 ### CSI260 - Final Project - Reading Tracker with User Statistics
 **Overview**: The goal of this project was to use object oriented programming to create a command line version of Goodreads<br>
 **Skills**: Python, OOP, API, pickle, numPy, pandas, dunder methods, getters and setters 
-**Repository Link**: [CSI260 - Final Project] (https://github.com/sullivaneg/okayreads_python/tree/main)
+**Repository Link**: [CSI260 - Final Project](https://github.com/sullivaneg/okayreads_python/tree/main)
 
 ### Raspberry Pi Proxmox (PxVirt) Project
 **Overview**: The goal of this project is to use a Raspberry Pi to host some lightweight VMs or LXC's using a ported version of Proxmox for ARM. I'm doing this as an intro into proxmox and building a virtual network for my more high powered servers that I'm going to run a Proxmox homelab on.
