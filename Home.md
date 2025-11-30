@@ -85,11 +85,6 @@ Some more specific demonstrations of my technical skills. Each skill will have p
 * [Networking a Small Enterprise Network using MultiLayer Switches in Packet Tracer](https://github.com/sullivaneg/TechJournal-NET330/wiki/Alternative-Lab-4.1%3A-Small-Enterprise-Lab)
 * [Networking a Small Enterprise Network for a Healthcare Facility in Packet Tracer](https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-5.1%3A-Small-Enterprise-Class-Lab)
 
-## Network Monitoring
-### Splunk
-* [Search and Reporting](https://github.com/sullivaneg/Independent-Learning/wiki/Intro-to-splunk#search-and-reporting)
-* [Knowledge Objects](https://github.com/sullivaneg/Independent-Learning/wiki/Intro-to-splunk#knowledge-objects)
-
 ### Subnetting/VLANS
 * [Subnet Design and VLAN Configuration on Cisco Switches (Packet Tracer Lab)](https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-2.1%3A-Subnet-Design)
 
@@ -101,6 +96,11 @@ Some more specific demonstrations of my technical skills. Each skill will have p
 * [Configuring Static NAT)[https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-6.1%3A-NAT-Configuration-%28Static-NAT%29]
 * [Configuring PAT)[https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-6.2%3A-NAT-Configuration-%28PAT%29]
 * [Champlain Example Lab - Networking with Cisco 2811 Routers and Static NAT and PAT](https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-6.3%3A-NAT-LAB-3%3A-Champlain-Example-Lab)
+
+## Network Monitoring
+### Splunk
+* [Search and Reporting](https://github.com/sullivaneg/Independent-Learning/wiki/Intro-to-splunk#search-and-reporting)
+* [Knowledge Objects](https://github.com/sullivaneg/Independent-Learning/wiki/Intro-to-splunk#knowledge-objects)
 
 ## Pentesting
 * [OWASP - Gruyere (XSS, XSRF, Information Disclosure by Path Traversal, and Data Tampering by Path Traversal](https://github.com/sullivaneg/TechJournal-SEC260/wiki/OWASP-Class-Lab-2---Gruyere)
