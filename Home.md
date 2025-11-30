@@ -58,7 +58,7 @@ Some more specific demonstrations of my technical skills. Each skill will have p
 
 ## Firewalls
 ### pfsense
-* pfsense Firewall Configuration [example a(https://github.com/sullivaneg/SYS265_Final-Project/wiki/Firewall-Configuration), [example b](https://github.com/sullivaneg/TechJournal-SYS255/wiki/Lab-01:-Virtual-Firewall-and-Windows-10-Configuration)
+* pfsense Firewall Configuration [example a](https://github.com/sullivaneg/SYS265_Final-Project/wiki/Firewall-Configuration), [example b](https://github.com/sullivaneg/TechJournal-SYS255/wiki/Lab-01:-Virtual-Firewall-and-Windows-10-Configuration)
 
 ### Mod Security
 * [Installation and Configuration](https://github.com/sullivaneg/TechJournal-SEC260/wiki/Mod-Security-Configuration)
