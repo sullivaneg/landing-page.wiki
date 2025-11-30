@@ -41,6 +41,7 @@ A menu of my tech journals for all my classes sorted by subject matter.
 ### Raspberry Pi Proxmox (PxVirt) Project
 **Overview**: The goal of this project is to use a Raspberry Pi to host some lightweight VMs or LXC's using a ported version of Proxmox for ARM. I'm doing this as an intro into proxmox and building a virtual network for my more high powered servers that I'm going to run a Proxmox homelab on.
 **Skills**: Proxmox, VMs, LXC, OpenProject, firewalls, networking, Raspberry Pi, Debian linux (bookworm)
+**Repository Link**: [Raspberry-Pi-Proxmox-Lab](https://github.com/sullivaneg/Raspberry-Pi-Proxmox-Lab/wiki)
 
 ***
 # Technical Skills
