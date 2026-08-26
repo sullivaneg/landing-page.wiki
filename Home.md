@@ -6,8 +6,7 @@ A menu of my tech journals for all my classes sorted by subject matter.
 ## Cybersecurity
 * [SEC350: Enterprise and Network Security Controls](https://github.com/sullivaneg/TechJournal-SEC350/wiki)
 * [SEC335: Ethical Hacking and Penetration Testing](https://github.com/sullivaneg/TechJournal-SEC335/wiki)
-* [SEC260: Web and Applications Security Class](https://github.com/sullivaneg/TechJournal-SEC260/wiki)
-* SEC250: 
+* [SEC260: Web and Applications Security Class](https://github.com/sullivaneg/TechJournal-SEC260/wiki) 
 * [SEC110: Cybersecurity Fundamentals](https://github.com/sullivaneg/TechJournal-SEC110/wiki)
 
 ## System Administration
